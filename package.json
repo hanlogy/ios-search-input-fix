@@ -1,0 +1,10 @@
+{
+  "name": "ios-search-input-fix",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "serve ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
